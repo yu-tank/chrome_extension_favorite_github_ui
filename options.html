@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PAT設定 - GitHub Favorites</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>PAT設定</h1>
+      </header>
+      <p class="description">GitHubのPersonal Access Tokenを設定します。PR一覧の取得に使用します。</p>
+      <section class="panel">
+        <div id="patMessage" class="pat-message muted" aria-live="polite"></div>
+        <div class="pat-form">
+          <label for="patInput">Personal Access Token</label>
+          <input type="password" id="patInput" class="pat-input" placeholder="ghp_xxxx..." autocomplete="off" />
+          <div class="pat-actions">
+            <button type="button" id="patSave" class="primary">保存</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

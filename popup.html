@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Favorites</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>GitHub Favorites</h1>
+      </header>
+
+      <section class="panel">
+        <h2>お気に入り</h2>
+        <ul id="favoritesList" class="favorite-list"></ul>
+      </section>
+
+      <section class="panel pat-panel">
+        <div id="patMessage" class="pat-message muted" aria-live="polite"></div>
+        <div class="pat-actions">
+          <button type="button" id="patSettings" class="small secondary">PAT設定</button>
+          <button type="button" id="patFetch" class="small">PRを取得</button>
+        </div>
+      </section>
+
+      <section class="panel pr-panel" id="prPanel" hidden>
+        <h2>自分が作成したPR（OPEN）</h2>
+        <ul id="myPrList" class="pr-list"></ul>
+        <h2>自分がレビューアーのPR（OPEN）</h2>
+        <ul id="reviewPrList" class="pr-list"></ul>
+      </section>
+
+      <section class="panel">
+        <h2>現在のページ</h2>
+        <div id="detectedRepo" class="repo-card muted">GitHubリポジトリを検出中...</div>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
